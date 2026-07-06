@@ -1,0 +1,19 @@
+Core Analysis (EDA)
+
+Transaction volume peaks at 10:00 with 18545 transactions, while the quietest hour is 20:00 with only 603 transactions - indicating a clear demand pattern the store could staff around.
+
+
+Revenue peaks at 10:00, generating $88,673.39, and the top 3 revenue hours account for 36.7% of total daily revenue — showing sales are concentrated in a narrow window rather than spread evenly.
+
+Morning generates the most revenue ($388,288.67) and the highest transaction count (81,751), while Evening trails behind with only $65,668.52 from 14,193 transactions — suggesting that commuter demand in the morning drives sales, while evenings are relatively quiet.
+
+Coffee is the top-performing category, generating $269,952.45 (38.6% of total revenue), while Packaged Chocolate contributes the least ($4,407.64) — suggesting inventory and promotional focus should weight toward Coffee.
+
+Sanity check passed: heatmap values match the pivot table. For example, Astoria at hour 9 shows $23,183.57 and Hell's Kitchen at hour 17 shows $12,789.50, consistent across both outputs.
+
+Hell's Kitchen at 10:00 is the single busiest store/hour combination, generating $33,605.81 in revenue — confirming peak demand during the morning rush.
+
+Per-location peaks: Astoria at 10:00 ($24,426.12), Hell's Kitchen at 10:00 ($33,605.81), Lower Manhattan at 10:00 ($30,641.46). The overall lowest non-zero revenue cell is $299.27 at Lower Manhattan, 20:00 — indicating minimal late-evening demand.
+
+Cross-location analysis shows Hell's Kitchen at 10:00 as the single busiest store/hour combination, generating $33,605.81 in revenue (see heatmap: 05_location_hour_heatmap.png). All three locations follow a similar hourly pattern, with revenue concentrated in the same peak window rather than each store having a distinct rush hour — suggesting demand is driven more by time-of-day than by location-specific customer behavior.
+

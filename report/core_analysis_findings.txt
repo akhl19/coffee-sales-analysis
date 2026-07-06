@@ -1,0 +1,15 @@
+
+CORE ANALYSIS FINDINGS
+
+1. Hourly Transaction Volume (see chart: 01_hourly_transactions.png):
+[Transaction volume peaks at 10:00 with 18545 transactions, while the quietest hour is 20:00 with only 603 transactions - indicating a clear demand pattern the store could staff around.]
+
+2. Hourly Revenue (see chart: 02_hourly_revenue.png):
+[Revenue peaks at 10:00, generating $88,673.39, and the top 3 revenue hours account for 36.7% of total daily revenue — showing sales are concentrated in a narrow window rather than spread evenly.]
+
+3. Time-Bucket Comparison (see chart: 03_time_bucket_comparison.png):
+[Morning generates the most revenue ($388,288.67) and the highest transaction count (81,751), while Evening trails behind with only $65,668.52 from 14,193 transactions — suggesting that commuter demand in the morning drives sales, while evenings are relatively quiet.]
+
+4. Product Category Revenue (see chart: 04_category_revenue.png):
+[Coffee is the top-performing category, generating $269,952.45 (38.6% of total revenue), while Packaged Chocolate contributes the least ($4,407.64) — suggesting inventory and promotional focus should weight toward Coffee.
+]
