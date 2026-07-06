@@ -15,3 +15,14 @@ Streamlit dashboard for Afficionado Coffee Roasters sales analytics.
 - Location × hour heatmap
 - Product category chart
 
+
+## Key Findings
+- Peak hour: 10:00 AM across all 3 locations
+- Top time bucket: Morning ($388,288.67 revenue, 81,751 transactions)
+- Top product category: Coffee (38.6% of total revenue)
+- Hell's Kitchen leads total revenue ($236,511.17)
+
+## Data Limitation
+The source dataset contains only `year` and `transaction_time` (no calendar date),
+so this analysis is scoped to hourly and time-bucket patterns rather than
+daily/weekly trends.
